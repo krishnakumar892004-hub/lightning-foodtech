@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lightning FoodTech | Thanjavur's Food Shop Directory</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Poppins:wght@300;400;500;600;700&family=Mukta:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+    <div class="header-inner">
+        <div class="brand">
+            <span class="brand-bolt">⚡</span>
+            <div class="brand-text">
+                <h1>Lightning FoodTech</h1>
+                <p>Thanjavur's Food Shop Directory</p>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <a href="#shops">Shops</a>
+            <a href="#specials">Specials</a>
+            <a href="#about">About</a>
+        </nav>
+    </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+    <div class="hero-content">
+        <p class="hero-eyebrow">பிரகதீஸ்வரர் நகரம் · The Big Temple City</p>
+        <h2 class="hero-title">10 shops. One street food<br>legacy. Thanjavur, plated.</h2>
+        <p class="hero-sub">From seeraga samba biryani near the Big Temple to Cauvery river fish fry on Vallam Road — find every plate that makes Thanjavur, Thanjavur.</p>
+        <div class="hero-actions">
+            <a href="#shops" class="btn btn-primary">Browse shops</a>
+            <a href="#specials" class="btn btn-ghost">Today's specials</a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat"><strong id="stat-shops">10</strong><span>Shops listed</span></div>
+            <div class="stat"><strong id="stat-foods">40</strong><span>Dishes tracked</span></div>
+            <div class="stat"><strong>4.4★</strong><span>Avg. rating</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- kolam divider (signature element) -->
+<div class="kolam-divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 40" preserveAspectRatio="none">
+        <line x1="0" y1="20" x2="1200" y2="20" stroke="currentColor" stroke-width="1" stroke-dasharray="2 10"/>
+        <g fill="currentColor">
+            <circle cx="20" cy="20" r="3"/><circle cx="80" cy="20" r="3"/><circle cx="140" cy="20" r="3"/>
+            <circle cx="200" cy="20" r="3"/><circle cx="260" cy="20" r="3"/><circle cx="320" cy="20" r="3"/>
+            <circle cx="380" cy="20" r="3"/><circle cx="440" cy="20" r="3"/><circle cx="500" cy="20" r="3"/>
+            <circle cx="560" cy="20" r="3"/><circle cx="620" cy="20" r="3"/><circle cx="680" cy="20" r="3"/>
+            <circle cx="740" cy="20" r="3"/><circle cx="800" cy="20" r="3"/><circle cx="860" cy="20" r="3"/>
+            <circle cx="920" cy="20" r="3"/><circle cx="980" cy="20" r="3"/><circle cx="1040" cy="20" r="3"/>
+            <circle cx="1100" cy="20" r="3"/><circle cx="1160" cy="20" r="3"/>
+        </g>
+    </svg>
+</div>
+
+<!-- ============ SEARCH / FILTER BAR ============ -->
+<section class="toolbar">
+    <div class="toolbar-inner">
+        <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="searchInput" placeholder="Search shops or dishes… e.g. biryani, rasam, coffee">
+        </div>
+        <div class="filter-chips" id="filterChips">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="Veg">Veg</button>
+            <button class="chip" data-filter="Non-Veg">Non-Veg</button>
+        </div>
+    </div>
+    <p class="toolbar-status" id="toolbarStatus">Loading shops from the server…</p>
+</section>
+
+<!-- ============ SHOPS GRID ============ -->
+<section class="shops-section" id="shops">
+    <div class="section-heading">
+        <span class="eyebrow">01 — The Directory</span>
+        <h3>Shops of Thanjavur</h3>
+    </div>
+    <div class="shops-grid" id="shopsGrid">
+        <!-- Shop cards injected here by app.js -->
+    </div>
+</section>
+
+<div class="kolam-divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 40" preserveAspectRatio="none">
+        <line x1="0" y1="20" x2="1200" y2="20" stroke="currentColor" stroke-width="1" stroke-dasharray="2 10"/>
+        <g fill="currentColor">
+            <circle cx="20" cy="20" r="3"/><circle cx="80" cy="20" r="3"/><circle cx="140" cy="20" r="3"/>
+            <circle cx="200" cy="20" r="3"/><circle cx="260" cy="20" r="3"/><circle cx="320" cy="20" r="3"/>
+            <circle cx="380" cy="20" r="3"/><circle cx="440" cy="20" r="3"/><circle cx="500" cy="20" r="3"/>
+            <circle cx="560" cy="20" r="3"/><circle cx="620" cy="20" r="3"/><circle cx="680" cy="20" r="3"/>
+            <circle cx="740" cy="20" r="3"/><circle cx="800" cy="20" r="3"/><circle cx="860" cy="20" r="3"/>
+            <circle cx="920" cy="20" r="3"/><circle cx="980" cy="20" r="3"/><circle cx="1040" cy="20" r="3"/>
+            <circle cx="1100" cy="20" r="3"/><circle cx="1160" cy="20" r="3"/>
+        </g>
+    </svg>
+</div>
+
+<!-- ============ SPECIALS ============ -->
+<section class="specials-section" id="specials">
+    <div class="section-heading light">
+        <span class="eyebrow">02 — Chef's Picks</span>
+        <h3>Today's Specials</h3>
+    </div>
+    <div class="specials-track" id="specialsTrack">
+        <!-- Special food cards injected here by app.js -->
+    </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about-section" id="about">
+    <div class="about-inner">
+        <div class="about-text">
+            <span class="eyebrow">03 — About</span>
+            <h3>Built for the streets of Thanjavur</h3>
+            <p>Thanjavur, in Tamil Nadu, India, is home to the UNESCO-listed Brihadeeswarar Temple — and just as famous among locals for its seeraga samba biryani, garlic rasam and filter coffee culture. Lightning FoodTech maps out ten of the city's everyday food shops so you always know where to eat next, what it costs, and what to order.</p>
+        </div>
+        <div class="about-card">
+            <p class="about-card-label">Full stack, end to end</p>
+            <ul>
+                <li><span>Frontend</span> HTML · CSS · JavaScript</li>
+                <li><span>Backend</span> Node.js · Express</li>
+                <li><span>Database</span> MySQL</li>
+                <li><span>Connection</span> REST API (fetch)</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+    <p>⚡ Lightning FoodTech — a Thanjavur food shop directory, Tamil Nadu, India.</p>
+</footer>
+
+<!-- ============ SHOP DETAIL MODAL ============ -->
+<div class="modal-overlay" id="modalOverlay">
+    <div class="modal" role="dialog" aria-modal="true">
+        <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+        <div class="modal-body" id="modalBody">
+            <!-- Shop + food details injected here by app.js -->
+        </div>
+    </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
